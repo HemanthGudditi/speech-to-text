@@ -1,4 +1,4 @@
-# 🎙️ SpeechScribe — Speech to Text Application
+# SpeechScribe — Speech to Text Application
 
 A full-stack web application that converts spoken audio into written text.  
 Built with **Java 17 + Spring Boot 3.2** on the backend and **React 18** on the frontend.  
@@ -6,9 +6,9 @@ Uses **AssemblyAI** for AI-powered transcription and **PostgreSQL** as the datab
 
 ---
 
-## 📁 Project Structure
+Project Structure
 
-```
+
 speech-to-text/
 ├── backend/                        ← Spring Boot REST API
 │   ├── src/main/java/com/speechapp/
@@ -20,7 +20,7 @@ speech-to-text/
 │   │   ├── config/                 ← Security config, CORS, Async
 │   │   └── dto/                    ← Request/Response DTOs
 │   ├── src/main/resources/
-│   │   └── application.properties  ← ⚠️ Configure your DB + API key here
+│   │   └── application.properties  ←  Configure your DB + API key here
 │   └── pom.xml
 ├── frontend/                       ← React.js UI
 │   ├── src/
@@ -36,7 +36,7 @@ speech-to-text/
 
 ---
 
-## ✅ Prerequisites — Install These First
+##  Prerequisites — Install These First
 
 | Tool | Version | Download |
 |------|---------|----------|
@@ -50,8 +50,7 @@ speech-to-text/
 
 ---
 
-## 🔑 Step 0 — Get Your Free AssemblyAI API Key
-
+##  Step 0 — Get Your Free AssemblyAI API Key
 1. Go to **https://www.assemblyai.com**
 2. Click **Sign Up** (free account, no credit card)
 3. After login → go to **Dashboard**
@@ -60,7 +59,7 @@ speech-to-text/
 
 ---
 
-## 🗄️ Step 1 — Create the PostgreSQL Database
+##  Step 1 — Create the PostgreSQL Database
 
 Open **pgAdmin** or **psql terminal** and run:
 
@@ -77,7 +76,7 @@ CREATE DATABASE speechapp;
 
 ---
 
-## ⚙️ Step 2 — Configure the Backend
+##  Step 2 — Configure the Backend
 
 Open this file:
 ```
@@ -101,7 +100,7 @@ Leave everything else as-is.
 
 ---
 
-## 🚀 Step 3 — Run the Backend
+##  Step 3 — Run the Backend
 
 ### Option A — Using STS 4 (Spring Tool Suite)
 
@@ -123,13 +122,13 @@ cd backend
 mvn spring-boot:run
 ```
 
-✅ Backend is running at: **http://localhost:8080**
+Backend is running at: **http://localhost:8080**
 
 The database tables (`users`, `transcriptions`) are **created automatically** on first run.
 
 ---
 
-## 🌐 Step 4 — Run the Frontend
+##  Step 4 — Run the Frontend
 
 Open a **new terminal** (keep backend running):
 
@@ -139,11 +138,11 @@ npm install        ← only needed first time (downloads React packages)
 npm start
 ```
 
-✅ Frontend opens automatically at: **http://localhost:3000**
+ Frontend opens automatically at: **http://localhost:3000**
 
 ---
 
-## 🧪 Step 5 — Test the Application
+##  Step 5 — Test the Application
 
 1. Open **http://localhost:3000** in your browser
 2. Click **Register** → create an account
@@ -158,11 +157,11 @@ npm start
 
 ---
 
-## 📡 REST API Reference
+##  REST API Reference
 
 All endpoints require `Authorization: Bearer <token>` header except auth endpoints.
 
-### 🔐 Authentication
+###  Authentication
 ```
 POST /api/auth/register    → Register new user
 POST /api/auth/login       → Login, returns JWT token
@@ -177,15 +176,14 @@ DELETE /api/transcriptions/{id}           → Delete transcription
 GET    /api/transcriptions/{id}/download  → Download transcript as .txt
 ```
 
-### 👤 User
+###  User
 ```
 GET /api/user/profile    → Get profile + total transcription count
 ```
 
 ---
 
-## 🛠️ Tech Stack
-
+##  Tech Stack
 | Layer | Technology | Purpose |
 |-------|-----------|---------|
 | Language | Java 17 | Backend language |
@@ -203,22 +201,22 @@ GET /api/user/profile    → Get profile + total transcription count
 
 ---
 
-## ✨ Features
+##  Features
 
-- ✅ User Registration & Login with JWT tokens
-- ✅ Audio file upload (MP3, WAV, M4A, WebM, OGG — up to 50MB)
-- ✅ Browser microphone recording (no extra software needed)
-- ✅ AssemblyAI speech-to-text conversion
-- ✅ Async processing with real-time status polling
-- ✅ Multi-language support (English, Hindi, Spanish, French, German, etc.)
-- ✅ Transcription history saved in PostgreSQL
-- ✅ Confidence score shown per transcription
-- ✅ Download transcript as `.txt` file
-- ✅ Delete transcriptions
+-  User Registration & Login with JWT tokens
+-  Audio file upload (MP3, WAV, M4A, WebM, OGG — up to 50MB)
+- Browser microphone recording (no extra software needed)
+- AssemblyAI speech-to-text conversion
+-  Async processing with real-time status polling
+- Multi-language support (English, Hindi, Spanish, French, German, etc.)
+-  Transcription history saved in PostgreSQL
+- Confidence score shown per transcription
+- Download transcript as `.txt` file
+- Delete transcriptions
 
 ---
 
-## ❗ Common Issues & Fixes
+## Common Issues & Fixes
 
 | Problem | Fix |
 |---------|-----|
@@ -231,7 +229,7 @@ GET /api/user/profile    → Get profile + total transcription count
 
 ---
 
-## 🐳 Docker (Optional — Skip if Not Familiar)
+## Docker (Optional — Skip if Not Familiar)
 
 If you have Docker installed, you can run everything with one command:
 
@@ -242,7 +240,7 @@ docker-compose up -d
 
 ---
 
-## 📤 How to Push to GitHub (Step-by-Step)
+##  How to Push to GitHub (Step-by-Step)
 
 ### First Time Setup
 
