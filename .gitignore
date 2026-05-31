@@ -1,0 +1,28 @@
+# Maven
+backend/target/
+backend/.mvn/
+backend/*.jar
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Uploads (audio files)
+backend/uploads/
+
+# Environment / secrets
+*.env
+application-local.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
